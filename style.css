@@ -1,0 +1,212 @@
+/* General Page Styles */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #fff8f0; /* soft neutral background */
+    color: #333;
+}
+
+/* Top Site Navigation */
+.site-nav {
+    background-color: #2e7d32; /* Irish green */
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.site-nav a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.site-nav a:hover {
+    color: #c8f7c5;
+}
+
+/* Sections */
+section {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* St. Patrick's Day Section */
+.section-stpatrick {
+    background-color: #e6f2e6; /* soft green */
+    border-left: 8px solid #2e7d32;
+}
+
+/* Easter Section */
+/* Easter Page Colors */
+.section-easter {
+    background-color: #fff0f5; /* soft pastel pink */
+    border-left: 8px solid #fbcfe8; /* pink accent */
+}
+
+.section-easter-alt {
+    background-color: #f0fff0; /* light mint green pastel */
+    border-left: 8px solid #a0e7e5; /* pastel blue-green accent */
+}
+
+/* Headings for Easter */
+.section-easter h2,
+.section-easter-alt h2 {
+    color: #d6336c; /* darker pink/purple tone for headings */
+    text-align: center;
+}
+
+/* Easter Home Section */
+.section-easter-light {
+    background-color: #fffaf0; /* soft light pastel for home section */
+    border-left: 8px solid #fbcfe8; /* pink accent to match Easter theme */
+    padding: 40px 20px;
+    border-radius: 12px;
+    max-width: 900px;
+    margin: 20px auto;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* Paragraphs for Easter */
+.section-easter p,
+.section-easter-alt p {
+    font-size: 1.05em;
+    margin-bottom: 15px;
+}
+
+/* Centered Images */
+.image-container {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.image-container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Sticky Section Navigation (same as St. Patrick's, but pastel theme) */
+.section-nav {
+    background-color: #d6336c; /* pastel-themed nav */
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    position: sticky; /* follows the screen */
+    top: 60px; /* adjust below top nav */
+    z-index: 999;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.section-nav a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 5px 12px;
+    border-radius: 5px;
+}
+
+.section-nav a:hover {
+    background-color: #a8325f; /* slightly darker on hover */
+    transition: 0.3s;
+}
+
+/* Footer for Easter */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #d6336c; /* match section nav */
+    color: white;
+}
+
+/* Light Neutral Section */
+.section-light {
+    background-color: #fdfdfd;
+    border-left: 8px solid #aaa;
+}
+
+/* Headings */
+h1, h2 {
+    color: #2e7d32;
+    text-align: center;
+}
+
+h3 {
+    text-align: center;
+    font-weight: normal;
+    color: #555;
+}
+
+/* Paragraphs */
+p {
+    font-size: 1.05em;
+    margin-bottom: 15px;
+}
+
+/* Centered Text Class */
+.center-text {
+    text-align: center;
+}
+
+/* Images */
+.image-container {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.image-container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #2e7d32;
+    color: white;
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+.section-nav {
+    background-color: #4caf50; 
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    
+    position: sticky;
+    top: 60px; 
+    z-index: 999; 
+
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2); 
+}
+
+
+.section-nav a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 5px 12px;
+    border-radius: 5px;
+}
+
+.section-nav a:hover {
+    background-color: #2e7d32;
+    transition: 0.3s;
+}
